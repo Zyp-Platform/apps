@@ -1,0 +1,31 @@
+{
+  "name": "@zyp/apps",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ZYP Platform apps orchestration workspace",
+  "packageManager": "pnpm@9.12.0",
+  "scripts": {
+    "dev": "pnpm -r --parallel run dev",
+    "dev:remotes": "pnpm -r --parallel run dev",
+    "build": "pnpm -r run build",
+    "test": "pnpm -r run test",
+    "test:coverage": "pnpm -r run test:coverage",
+    "lint": "pnpm -r run lint",
+    "lint:fix": "pnpm -r run lint:fix",
+    "type-check": "pnpm -r run type-check",
+    "db:reset": "pnpm -r run db:reset",
+    "db:seed": "pnpm -r run db:seed"
+  },
+  "keywords": [
+    "zyp",
+    "platform",
+    "apps",
+    "workspace",
+    "orchestration"
+  ],
+  "author": "ZYP Platform",
+  "license": "MIT",
+  "devDependencies": {
+    "pnpm": "9.12.0"
+  }
+}
